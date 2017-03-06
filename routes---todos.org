@@ -2,13 +2,11 @@ http://guides.rubyonrails.org/routing.html
 
 | Helper	| HTTP Verb     | Path  | Controller#Action |
 | ------------- |:-------------:| -----:| -----------------:|
-| root_path     | rGET          | /     | pages#home        |
-| col 2 is      | centered      |   $12 |
+| root_path     |  GET          | /     | pages#home        |
+| new_todo_path | centered      |  /todos/new(.:format) |todos#new|
 | zebra stripes | are neat      |    $1 |
 
-  oot_path	GET	/	
-
-
+  
 about_path	GET	/about(.:format)	
 pages#about
 
