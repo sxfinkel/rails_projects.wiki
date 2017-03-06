@@ -19,3 +19,4 @@ def help
 end
 3.add to the routes.rb filesget '/help', to: 'pages#help'
 
+
