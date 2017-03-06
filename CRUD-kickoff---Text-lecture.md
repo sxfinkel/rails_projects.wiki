@@ -16,3 +16,6 @@ rails console
 
 To exit the rails console:
 exit
+
+
+resources :todos - this gives all crud actions
